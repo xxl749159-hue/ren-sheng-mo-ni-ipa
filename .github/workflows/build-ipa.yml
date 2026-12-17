@@ -11,7 +11,7 @@ jobs:
       - name: Reorganize files
         run: |
           mkdir -p RenShengMoNi/Assets.xcassets/AppIcon.appiconset
-          mv AppDelegate.swift ViewController.swift Info.plist index.html RenShengMoNi/ || true
+          mv AppDelegate.swift ViewController.swift Info.plist index.html LaunchScreen.storyboard RenShengMoNi/ || true
           mv icon-1024.png RenShengMoNi/Assets.xcassets/AppIcon.appiconset/ || true
           mv Contents.json RenShengMoNi/Assets.xcassets/AppIcon.appiconset/ || true
           echo '{"info":{"author":"xcode","version":1}}' > RenShengMoNi/Assets.xcassets/Contents.json
