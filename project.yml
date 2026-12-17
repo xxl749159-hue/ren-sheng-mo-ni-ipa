@@ -11,6 +11,9 @@ targets:
       - path: RenShengMoNi
     info:
       path: RenShengMoNi/Info.plist
+      properties:
+        CFBundleDisplayName: 模拟人生
+        UILaunchStoryboardName: LaunchScreen
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.selene.renshengmoni
