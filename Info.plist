@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleDisplayName</key>
-	<string>人生模拟</string>
+	<string>模拟人生</string>
 	<key>CFBundleName</key>
 	<string>RenShengMoNi</string>
 	<key>CFBundleIdentifier</key>
