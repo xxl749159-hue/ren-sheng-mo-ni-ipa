@@ -32,7 +32,7 @@ jobs:
       - name: Release IPA
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.12
+          tag_name: v1.3
 
-          name:  模拟人生 IPA v1.12
+          name:  模拟人生 IPA v1.3
           files: RenShengMoNi.ipa
